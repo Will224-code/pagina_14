@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Noviecita ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sección de Inicio -->
+    <section id="inicio" class="active">
+        <div class="floating-hearts"></div>
+        
+        <div class="content-wrapper">
+            <div class="main-content">
+                <h1 class="title">Para Mi Noviecita</h1>
+                <div class="subtitle">14 de Febrero, 2026</div>
+                
+                <div class="message">
+                    <p class="intro-text">
+                        Aunque la distancia nos separa físicamente, 
+                        mi amor por ti no conoce fronteras ni kilómetros.
+                    </p>
+                    <p class="intro-text">
+                        En este día especial, quiero que sientas lo cerca 
+                        que estás de mi corazón. He creado algo especial 
+                        para ti, con todo mi amor.
+                    </p>
+                </div>
+                
+                <button id="verRegalo" class="cta-button">
+                    <span class="button-text">Ver mi regalo</span>
+                    <span class="button-icon">❤️</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="decoration decoration-top-left"></div>
+        <div class="decoration decoration-bottom-right"></div>
+    </section>
+
+    <!-- Sección 3D -->
+    <section id="seccion3d">
+        <button id="volverBtn" class="back-button">← Volver</button>
+        
+        <div class="viewer-container">
+            <div class="viewer-header">
+                <h2 class="viewer-title">Tu Regalo Especial</h2>
+                <p class="viewer-subtitle">💕</p>
+            </div>
+            
+            <div id="canvas-container"></div>
+            
+            <div class="controls-hint">
+                <p>🖱️ Arrastra para rotar • 🔄 Scroll para zoom</p>
+            </div>
+        </div>
+
+        <div id="loading-screen">
+            <div class="loading-content">
+                <div class="loader"></div>
+                <p>Preparando tu regalo...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
